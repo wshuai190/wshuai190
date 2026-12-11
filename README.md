@@ -5,7 +5,7 @@ Member of Technical Staff at [**Keenable.ai**](https://keenable.ai), building we
 [![Website](https://img.shields.io/badge/shuaiwang.io-0f766e?style=flat-square&logo=astro&logoColor=white)](https://shuaiwang.io) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=JDKYomkAAAAJ&hl=en) [![X](https://img.shields.io/badge/@dylan__wangs-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/dylan_wangs) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shuai-wang-33125b196) [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0726-5250)
 
 <!-- METRICS:START -->
-📈 **1,629** citations · h-index **18** · i10-index **25** ([Google Scholar](https://scholar.google.com/citations?user=JDKYomkAAAAJ)) · 🧘 cultivation realm: **Foundation Establishment (筑基期)** ([what?](https://shuaiwang.io/about/))
+📈 **1,631** citations · h-index **18** · i10-index **25** ([Google Scholar](https://scholar.google.com/citations?user=JDKYomkAAAAJ)) · 🧘 cultivation realm: **Foundation Establishment (筑基期)** ([what?](https://shuaiwang.io/about/))
 <!-- METRICS:END -->
 
 #### 🔧 Things I build
@@ -26,11 +26,11 @@ Most of my research code from UQ lives under [@ielab](https://github.com/ielab) 
 #### 📰 Latest (auto-updated daily from [shuaiwang.io](https://shuaiwang.io/news/))
 
 <!-- NEWS:START -->
+- 📄 **Dec 2026** — [Frugal Rank-R1: Low-Compute Self-Distillation for Reasoning-Based Re-Ranking](https://shuaiwang.io/publication/2026-12-10-frugal-rank-r1)
+- 📣 **Dec 2026** — [Two Full Papers and One Short Paper Accepted at ECIR 2027](https://shuaiwang.io/news/#2026-12-10-two-full-papers-and-one-short-paper-accepted-at-)
 - 📣 **Nov 2026** — [Search, Inspect, Fetch Accepted at the EACL 2027 Main Conference](https://shuaiwang.io/news/#2026-11-13-search-inspect-fetch-accepted-at-the-eacl-2027-m)
 - 📄 **Nov 2026** — [RMIT-ADM+ S at TREC RAG 2026: Research Agents, Retriever Ablations, and Open-Weight Replication](https://shuaiwang.io/publication/2026-11-12-rmit-adm-s-at-trec)
 - 📣 **Nov 2026** — [New paper: RMIT-ADM+ S at TREC RAG 2026: Research Agents, Retriever Ablations, and Open-Weight Replication](https://shuaiwang.io/news/#2026-11-12-new-paper-rmit-adm-s-at-trec-rag-2026-research-a)
-- 📣 **Nov 2026** — [ITER Accepted at WSDM 2027 Findings](https://shuaiwang.io/news/#2026-11-03-iter-accepted-at-wsdm-2027-findings)
-- 📣 **Oct 2026** — [Joined Keenable.ai as Member of Technical Staff](https://shuaiwang.io/news/#2026-10-27-joined-keenable-ai-as-member-of-technical-staff)
 <!-- NEWS:END -->
 
 #### 💬 Say hi
